@@ -1,11 +1,5 @@
 # Hanako Dotfiles
 
-#### TODO
-- [ ] improve existing configs
-- [ ] make nixos config for each one
-- [ ] put profiles contents within a .config??
-
-
 #### PROFILES CONVENTIONS
 
 - **global**: used by the rest of the profiles. if a specific folder has a duplicate package inside (e.x.: like tmux) then i would recommend to use the tmux from that profile and not from the global... but do whatever you want to!
@@ -34,7 +28,7 @@ $ stow -d profile -t ~ config
 
 example: 
 ```sh
-$ stow -d desktop -t ~ nvim
+$ stow -d global -t ~ nvim
 ```
 
 5. now that folder is a reference to your config. you can change whatever you want and it'll be reflected

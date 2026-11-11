@@ -1,7 +1,8 @@
 return {
-  --NOTE: framework for taking notes with cli integration
+  --NOTE: framework for taking notes with cli integration (install the zk using your package manager and change the `enabled` to true)
   {
     "zk-org/zk-nvim",
+    enabled = false,
     name = "zk",
 		-- stylua: ignore
 		keys = {
@@ -17,6 +18,7 @@ return {
       picker = "telescope",
     },
   },
+
   --NOTE: useful for checklists
   {
     "bngarren/checkmate.nvim",

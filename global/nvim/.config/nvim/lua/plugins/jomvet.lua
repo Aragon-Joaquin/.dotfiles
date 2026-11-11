@@ -3,6 +3,6 @@
 
 return {
   enabled = false,
-  dir = "~/Desktop/jomvet.nvim",
+  dir = "~/Desktop/github/jomvet.nvim",
   opts = {},
 }

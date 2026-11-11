@@ -3,10 +3,12 @@ return {
   {
     "mason-org/mason.nvim",
     dependencies = {
-      -- lsp
-      "mason-org/mason-lspconfig.nvim",
-      -- formatters/linters
-      "WhoIsSethDaniel/mason-tool-installer.nvim",
+      --NOTE: UNCOMMENT FOR AUTOMATIC INSTALLTIONS
+      -- LSP: mason-lspconfig
+      -- FORMATTERS/LINTERS: mason-tool-installer
+
+      --"mason-org/mason-lspconfig.nvim",
+      --"WhoIsSethDaniel/mason-tool-installer.nvim",
     },
     config = function()
       require("mason").setup({
@@ -19,6 +21,7 @@ return {
         },
       })
 
+      --[[*
       require("mason-lspconfig").setup({
         ensure_installed = {
           "jsonls",
@@ -35,7 +38,9 @@ return {
           "roslyn_ls", --csharp
         },
       })
+      --]]
 
+      --[[*
       require("mason-tool-installer").setup({
         ensure_installed = {
           --everything
@@ -76,6 +81,7 @@ return {
           "oxfmt",
         },
       })
+      --]]
     end,
   },
 }

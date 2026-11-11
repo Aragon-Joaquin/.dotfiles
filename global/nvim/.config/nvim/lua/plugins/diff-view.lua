@@ -1,5 +1,6 @@
 return {
   "sindrets/diffview.nvim",
+  enabled = false,
   cmd = { "DiffviewOpen", "DiffviewClose", "DiffviewToggleFiles", "DiffviewFocusFiles" },
   keys = {
     { "<leader>gg", "<cmd>DiffviewOpen<cr>", desc = "Open Diffview" },

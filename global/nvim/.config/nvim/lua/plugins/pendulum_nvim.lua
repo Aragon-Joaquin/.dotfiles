@@ -1,5 +1,8 @@
+-- Tracks how many hours you spent programming. i kinda like it, you can disable it
+
 return {
   "ptdewey/pendulum-nvim",
+  enabled = true,
   config = function()
     require("pendulum").setup({
       gen_reports = true,
