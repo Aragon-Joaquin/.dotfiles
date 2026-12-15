@@ -26,4 +26,9 @@ return {
       variables = true, -- Enable string templates
     },
   },
+
+  -- for presentation (powerpoint style)
+  {
+    "tjdevries/present.nvim",
+  },
 }

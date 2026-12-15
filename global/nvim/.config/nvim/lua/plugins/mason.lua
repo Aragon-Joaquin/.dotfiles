@@ -7,7 +7,7 @@ return {
       -- LSP: mason-lspconfig
       -- FORMATTERS/LINTERS: mason-tool-installer
 
-      --"mason-org/mason-lspconfig.nvim",
+      "mason-org/mason-lspconfig.nvim",
       --"WhoIsSethDaniel/mason-tool-installer.nvim",
     },
     config = function()
@@ -21,7 +21,6 @@ return {
         },
       })
 
-      --[[*
       require("mason-lspconfig").setup({
         ensure_installed = {
           "jsonls",
@@ -38,7 +37,6 @@ return {
           "roslyn_ls", --csharp
         },
       })
-      --]]
 
       --[[*
       require("mason-tool-installer").setup({

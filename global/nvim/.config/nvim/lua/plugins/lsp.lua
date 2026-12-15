@@ -59,6 +59,7 @@ local servers_config = {
   phpactor = {},
   vue_ls = {},
   hls = {},
+  rust_analyzer = {},
 }
 
 return {
