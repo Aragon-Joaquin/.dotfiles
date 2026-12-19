@@ -61,7 +61,7 @@
       vpl-gpu-rt
     ];
   };
-  hardware.pulseaudio.enable = false;
+  services.pulseaudio.enable = false;
 
   #NOTE: boot
   boot.loader.systemd-boot.enable = true;
@@ -76,7 +76,7 @@
   # ];
 
   #NOTE: network
-  networking.hostName = "nixos_btw";
+  networking.hostName = "nixosbtw";
   networking.networkmanager.enable = true; # nmcli & nmtui.
   # networking.firewall.allowedTCPPorts = [ ... ];
   # networking.firewall.allowedUDPPorts = [ ... ];

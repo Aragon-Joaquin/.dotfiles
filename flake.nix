@@ -25,7 +25,7 @@
       ...
     }:
     {
-      nixosConfigurations.nixos_btw = nixpkgs.lib.nixosSystem {
+      nixosConfigurations.nixosbtw = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
           ./configuration.nix

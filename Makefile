@@ -1,5 +1,5 @@
 rebuild:
-	@sudo nixos-rebuild switch --flake ~/.dotfiles#nixos_btw
+	@sudo nixos-rebuild switch --flake ~/.dotfiles#nixosbtw
 
 
 .PHONY: rebuild
