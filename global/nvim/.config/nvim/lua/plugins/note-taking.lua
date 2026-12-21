@@ -101,11 +101,20 @@ return {
       style = {
         CheckmateOnHoldMarker = { fg = "#737aa2", bold = true },
         CheckmateOnHoldMainContent = { fg = "#737aa2", strikethrough = true },
+        CheckmateDiscardedMarker = { fg = "#ff5555", bold = true },
+        CheckmateDiscardedMainContent = { fg = "#737aa2", strikethrough = true },
+        CheckmateDiscardedAdditionalContent = { fg = "#cc4444" },
       },
 
       todo_states = {
         -- we don't need to set the `markdown` field for `unchecked` and `checked` as these can't be overriden
         unchecked = { marker = "□", order = 1 },
+        discarded = {
+          markdown = "~",
+          marker = "✘",
+          order = 2,
+          type = "inactive",
+        },
         checked = { marker = "✔", order = 2 },
         in_progress = {
           marker = "◐",
@@ -187,7 +196,7 @@ return {
           aliases = { "deprecated", "discarded", "paused" },
           style = { fg = "#6272a4", bold = true, strikethrough = false }, -- does not work :C
           get_value = function()
-            return 'Reason: ""'
+            return '""'
           end,
           key = "<leader>t5",
           sort_order = 50,
@@ -199,6 +208,21 @@ return {
           on_remove = function(todo)
             require("checkmate").set_todo_state(todo, "unchecked")
           end,
+        },
+        removed = {
+          aliases = { "removed", "rejected", "dismissed" },
+          style = { fg = "#FF9999", italic = true },
+          get_value = function()
+            return '""'
+          end,
+          key = "<leader>t6",
+          on_add = function(todo)
+            require("checkmate").set_todo_state(todo, "discarded")
+          end,
+          on_remove = function(todo)
+            require("checkmate").set_todo_state(todo, "discarded")
+          end,
+          sort_order = 30,
         },
       },
     },
